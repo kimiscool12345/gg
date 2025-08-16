@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessing Values with HTML DOM</title>
+</head>
+
+<body>
+    <h2>HTML DOM Project: Objects & Arrays</h2>
+
+    <!-- Display outputs -->
+    <p id="objectOutput"></p>
+    <p id="arrayIndexOutput"></p>
+    <p id="arrayJoinOutput"></p>
+    <p id="arrayPopOutput"></p>
+
+    <script>
+        // 1️⃣ Create an object
+        var person = {
+            name: "Toluwanimi",
+            age: 12,
+            city: "Lagos"
+        };
+
+        // Display object values using keys
+        document.getElementById("objectOutput").innerHTML =
+            "Name: " + person.name + ", Age: " + person.age + ", City: " + person.city;
+
+        // 2️⃣ Create an array
+        var fruits = ["Apple", "Banana", "Orange", "Mango"];
+
+        // Display array values using index
+        document.getElementById("arrayIndexOutput").innerHTML =
+            "First fruit: " + fruits[0] + ", Second fruit: " + fruits[1];
+
+        // 3️⃣ Display whole array using join()
+        document.getElementById("arrayJoinOutput").innerHTML =
+            "All fruits (join): " + fruits.join(", ");
+
+        // 4️⃣ Remove last element with pop() and display updated array
+        fruits.pop();
+        document.getElementById("arrayPopOutput").innerHTML =
+            "After pop(): " + fruits.join(", ");
+    </script>
+</body>
+
+</html>
